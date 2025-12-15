@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <h1>Feeding Time app!</h1>
+        <label id="l1" for="userInput">Čas posledního krmení: </label>
+        <input id="i1" type="time" name="userInput"></input><br><br>
+
+        <div class="dID">
+            <label for="pocet">Denní frekvence krmení:</label><br><br>
+            <input type="number" id="pocet" name="pocet" min="0" max="24" step="0.5" value="3"style="display:block;margin:0 auto;"><br><br>
+        </div>
+
+        <div class="nID">
+            <label for="pocet2">Noční frekvence krmení:</label><br><br>
+            <input type="number" id="pocet2" name="pocet2" min="0" max="24" step="0.5" value="4"style="display:block;margin:0 auto;"><br><br>
+        </div>
+
+        <button id="b1" type="button" onclick=feeding() >Potvrdit</button>
+    </form>
+
+    <p id="day-feed"></p>
+    <p id="night-feed"></p>
+    
+<script src="app.js"></script>
+</body>
+</html>
